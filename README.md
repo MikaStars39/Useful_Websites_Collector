@@ -167,6 +167,8 @@ matrix cookbook http://faculty.bicmr.pku.edu.cn/~wenzw/bigdata/matrix-cook-book.
 
 Kaggle [https://www.kaggle.com](https://www.kaggle.com)
 
+机器人学习与具身智能资源 [BotsTest](https://botstest.com/)：按任务浏览模型、数据集与评测基准，也可查找具身智能学习路线。
+
 [中英字幕]吴恩达机器学习系列课程_哔哩哔哩_bilibili https://www.bilibili.com/video/BV164411b7dx/
 
 (强推|双字)2022吴恩达机器学习Deeplearning.ai课程_哔哩哔哩_bilibili https://www.bilibili.com/video/BV1Pa411X76s/?vd_source=43f8c3731b7d35924989fa2835a2315f
